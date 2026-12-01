@@ -210,6 +210,7 @@
 <div class="p-4 bg-gray-50 dark:bg-gray-800 rounded-lg">
   <form
     class="flex gap-4 flex-wrap"
+    novalidate
     onsubmit={(e) => {
       e.preventDefault();
       applyFilters();
