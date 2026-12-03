@@ -1,0 +1,18 @@
+{
+  "PlayerSetup": 351,
+  "PlayerStats": 439,
+  "UpdateHpMpTp": 525,
+  "ActorControl": 373,
+  "ActorControlSelf": 846,
+  "ClientTrigger": 892,
+  "EventStart": 338,
+  "EventPlay": 348,
+  "EventPlay4": 948,
+  "EventFinish": 740,
+  "GuessDoAction": 607,
+  "SystemLogMessage": 738,
+  "StatusEffectList": 915,
+  "StatusEffectList3": 625,
+  "FishingResultMsg": 565,
+  "WeatherChange": 313
+}
