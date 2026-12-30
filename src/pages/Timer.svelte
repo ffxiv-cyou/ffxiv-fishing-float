@@ -340,6 +340,16 @@
       }
     }
 
+    // 挂上咬钩概率（按鱼饵统计）
+    let rates = new Map(
+      onlineHistory.probability?.rates
+        ?.filter((r) => r.bait === bait)
+        .map((r) => [r.id, r.rate]) ?? [],
+    );
+    for (let stat of merged) {
+      stat.rate = rates.get(stat.fish);
+    }
+
     return merged;
   });
 

@@ -566,6 +566,9 @@ export interface FishDurationResponse {
   merged: Array<FishDurationDistribution>;
   samples: Array<FishSampleCount>;
   conditions?: Array<FishRequirement>;
+  probability?: {
+    rates: Array<FishProbabilityItem>;
+  };
 }
 
 /**

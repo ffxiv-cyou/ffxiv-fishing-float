@@ -66,6 +66,11 @@
     return classes;
   }
 
+  function getFishRate(item: HistoryStatsItem): string {
+    if (item.rate === undefined) return "";
+    return (item.rate * 100).toFixed(0) + "%";
+  }
+
   let filtedStats = $derived.by(() => {
     let mod = [];
     for (let item of stats) {
@@ -99,6 +104,9 @@
     >
       <span class="fish-name">
         {db.getItemName(stat.fish)}
+      </span>
+      <span class="fish-rate">
+        {getFishRate(stat)}
       </span>
     </div>
   {/each}
@@ -142,6 +150,7 @@
     margin-left: calc(var(--min-time) / var(--total-time) * 100%);
     margin-right: calc(100% - (var(--max-time) / var(--total-time) * 100%));
     position: relative;
+    white-space: nowrap;
 
     --height: 20px;
     height: var(--height);
@@ -196,7 +205,8 @@
     right: -32px;
   }
 
-  .fish-name {
+  .fish-name,
+  .fish-rate {
     text-shadow:
       var(--color) 1px 1px 2px,
       var(--color) -1px -1px 2px,
@@ -204,6 +214,14 @@
       var(--color) 1px -1px 2px;
     white-space: nowrap;
     color: #ffffff;
+  }
+
+  .fish-rate {
+    font-size: 0.9em;
+  }
+
+  :global([data-fish-rate="hidden"]) .fish-rate {
+    display: none;
   }
 
   .stats-cursor {

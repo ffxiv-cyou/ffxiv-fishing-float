@@ -187,6 +187,25 @@
         >设置后，竿时和历史记录的最右侧时间（最大竿时）将不会小于设定值</span
       >
     </div>
+    <div class="setting-item">
+      <span class="setting-name">咬钩概率展示</span>
+      <input
+        type="radio"
+        name="tug-rate"
+        value="hidden"
+        id="tug-rate-hidden"
+        bind:group={config.FishRate}
+      />
+      <label for="tug-rate-hidden">隐藏</label>
+      <input
+        type="radio"
+        name="tug-rate"
+        value="show"
+        id="tug-rate-show"
+        bind:group={config.FishRate}
+      />
+      <label for="tug-rate-show">展示</label>
+    </div>
     <h2>鱼识</h2>
     <div class="setting-item">
       <span class="setting-name">显示鱼识进度</span>

@@ -16,6 +16,7 @@
       tugType: TugType.Medium,
       chum: false,
       count: 10,
+      rate: 0.12,
     },
     {
       zone: 426,
@@ -26,6 +27,7 @@
       tugType: TugType.Medium,
       chum: false,
       count: 10,
+      rate: 0.23,
     },
     {
       zone: 426,
@@ -36,6 +38,7 @@
       tugType: TugType.Medium,
       chum: false,
       count: 10,
+      rate: 0.04,
     },
     {
       zone: 426,
@@ -46,6 +49,7 @@
       tugType: TugType.Light,
       chum: false,
       count: 10,
+      rate: 0.08,
     },
     {
       zone: 426,
@@ -56,6 +60,7 @@
       tugType: TugType.Light,
       chum: false,
       count: 10,
+      rate: 0.12,
     },
     {
       zone: 426,
@@ -66,6 +71,7 @@
       tugType: TugType.Light,
       chum: false,
       count: 10,
+      rate: 0.11,
     },
     {
       zone: 426,
@@ -76,6 +82,7 @@
       tugType: TugType.Light,
       chum: false,
       count: 10,
+      rate: 0.22,
     },
     {
       zone: 426,
@@ -86,6 +93,7 @@
       tugType: TugType.Light,
       chum: false,
       count: 10,
+      rate: 0.07,
     },
     {
       zone: 426,
@@ -96,6 +104,7 @@
       tugType: TugType.Heavy,
       chum: false,
       count: 10,
+      rate: 0.05,
     },
   ];
 

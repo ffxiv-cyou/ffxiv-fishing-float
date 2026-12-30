@@ -84,7 +84,7 @@
 </script>
 
 <div class="timer" data-counter-style={config.IntuitionCounter}>
-  <div class="timer-body" {style} data-lure-window={config.lureEmptyWindowHandling}>
+  <div class="timer-body" {style} data-lure-window={config.lureEmptyWindowHandling} data-fish-rate={config.FishRate}>
     <!-- svelte-ignore a11y_click_events_have_key_events -->
     <!-- svelte-ignore a11y_no_static_element_interactions -->
     <div

@@ -44,6 +44,7 @@ export interface HistoryStatsItem {
 
   count: number;
   isPrecise?: boolean; // 是否为精准咬钩
+  rate?: number; // 咬钩率
 }
 
 /**

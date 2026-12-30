@@ -46,6 +46,8 @@ export class Config {
   conditionFilters: ConditionKind[] = ['phase', 'intuition', 'lure'];
   /** 条件过滤呈现: 'dim'-暗淡, 'hide'-隐藏, 'off'-关闭 */
   conditionFilterStyle: ConditionFilterStyle = 'dim';
+  /** 展示鱼的概率 */
+  fishRate: 'hidden' | 'show' = 'show';
 
   /** 极简模式颜色: [抛竿, 轻竿, 中竿, 重竿] */
   minimalColors: string[] = [];
@@ -115,6 +117,7 @@ export class Config {
       obj.conditionFilterStyle === 'hide' || obj.conditionFilterStyle === 'off'
         ? obj.conditionFilterStyle
         : 'dim';
+    this.fishRate = obj.fishRate === 'hidden' ? obj.fishRate : 'show';
 
     if (this.historyColors.length < 4) {
       this.historyColors.push('#b5c115');
@@ -431,6 +434,16 @@ export class Config {
   }
   set ConditionFilterStyle(value: ConditionFilterStyle) {
     this.conditionFilterStyle = value;
+    this.save();
+  }
+
+  /** 鱼咬钩概率呈现方式：'hidden'-隐藏, 'show'-显示 */
+  get FishRate() {
+    this.#subscribe();
+    return this.fishRate;
+  }
+  set FishRate(value: 'hidden' | 'show') {
+    this.fishRate = value;
     this.save();
   }
 }
