@@ -146,6 +146,8 @@
   }
 
   .stats-item {
+    display: flex;
+    align-items: center;
     margin-bottom: 4px;
     margin-left: calc(var(--min-time) / var(--total-time) * 100%);
     margin-right: calc(100% - (var(--max-time) / var(--total-time) * 100%));
@@ -182,7 +184,6 @@
 
   .stats-item::before,
   .stats-item::after {
-    position: absolute;
     color: #ffffffaa;
     text-shadow:
       #000000cc 1px 1px 2px,
@@ -191,18 +192,29 @@
       #000000cc 1px -1px 2px;
     font-size: 12px;
     width: 30px;
-    top: 0;
-    z-index: -1;
   }
 
   .stats-item::before {
     content: attr(data-min-time);
+    position: absolute;
     left: -34px;
+    top: 0;
     text-align: right;
+    z-index: -1;
   }
+
   .stats-item::after {
     content: attr(data-max-time);
-    right: -32px;
+    flex: 0 0 auto;
+    box-sizing: content-box;
+    width: 30px;
+    padding-left: 2px;
+    margin-left: auto;
+    margin-right: -32px;
+  }
+
+  .fish-name {
+    margin-left: auto;
   }
 
   .fish-name,
@@ -218,6 +230,7 @@
 
   .fish-rate {
     font-size: 0.9em;
+    padding-left: 0.25em;
   }
 
   :global([data-fish-rate="hidden"]) .fish-rate {
